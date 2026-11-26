@@ -1,0 +1,19 @@
+{
+  "source_url": "https://zenodo.org/records/17684862",
+  "source_version": "v2",
+  "source_filename": "aggregated_experiment_data.pkl",
+  "source_md5": "af99f1f859136ca4a6dad47a1aa7c86d",
+  "source_sha256": "e84484e116187448dbba1c6860c5970b6ae2bc7a58f20b3a1525d0b5dedb0fd5",
+  "license": "CC-BY-4.0",
+  "attribution": "Ash Robbins (2025), Goal-Directed Learning in Cortical Organoids - Experimental Data and Code, doi:10.5281/zenodo.17684862",
+  "extracted_date": "2026-11-03",
+  "experiment_records": 38,
+  "run_records": 426,
+  "unique_organoid_values": 16,
+  "unique_chip_values": 15,
+  "eligible_experiments": 29,
+  "eligible_organoids": 15,
+  "eligible_batches": 7,
+  "definition": "One row per experiment record. Rate is mean of finite baseline firing_rates_hz. STTC feature is mean absolute finite upper-triangle off-diagonal sttc_first_order. Target is median finite top_decile among exp_type rl runs. Exclusions are explicit.",
+  "scope": "Teaching association analysis of this file, not a causal claim or a new confirmation of the paper. Baseline timing and batch dependence require separate validation for prospective or population claims."
+}
