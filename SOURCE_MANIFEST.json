@@ -1,0 +1,56 @@
+[
+  {
+    "path": "practice/run_practice.py",
+    "source_filename": "run_practice.py",
+    "sha256": "d369d0927f464339f5688806f588ea778fc62fee72c78bcc9b3b6b2492ca658e",
+    "bytes": 4629
+  },
+  {
+    "path": "practice/teaching_lab.py",
+    "source_filename": "teaching_lab.py",
+    "sha256": "4cf9581836b39a572b1cc496e815dc9300c58111795194264f06f38ee81013b8",
+    "bytes": 13580
+  },
+  {
+    "path": "practice/agent_lab.py",
+    "source_filename": "agent_lab.py",
+    "sha256": "e9b96d3a749d7286c3f6105cab071bf43747c53731912ad6bfb3f5de13b67f80",
+    "bytes": 24560
+  },
+  {
+    "path": "practice/mechanisms_lab.py",
+    "source_filename": "mechanisms_lab.py",
+    "sha256": "0a2d042771d79e1c81ede881c5a77a9838e37ecabec73139ec69b3abae2d927b",
+    "bytes": 18949
+  },
+  {
+    "path": "practice/analyze_lab01.py",
+    "source_filename": "analyze_lab01.py",
+    "sha256": "f4343cc1514a4adc1231d394baf5f19a6d20575aebeef33ce30988fc495b167a",
+    "bytes": 2887
+  },
+  {
+    "path": "practice/bio_features.csv",
+    "source_filename": "bio_features.csv",
+    "sha256": "5aea0f2d0c90d12c43967e06f812f38047e7397afdbe5652e9e7cee9fd04fe63",
+    "bytes": 3744
+  },
+  {
+    "path": "practice/bio_provenance.json",
+    "source_filename": "bio_provenance.json",
+    "sha256": "821cef6d530850a6e214071eb7cbdb6b6db23c84b16abacda00e45726e45371a",
+    "bytes": 1173
+  },
+  {
+    "path": "practice/protocol_source_history.txt",
+    "source_filename": "protocol_source_history.txt",
+    "sha256": "3a8cdb3827b93059d615b6cdfe88e8fbbe3ca09d6776c0e00dadf0c40fcf0065",
+    "bytes": 3627
+  },
+  {
+    "path": "practice/README.txt",
+    "source_filename": "README.txt",
+    "sha256": "36bd2dc8e7985d9bc2b27a2520313d2ffd92f1c49745047c53f3d06fea374625",
+    "bytes": 7346
+  }
+]
